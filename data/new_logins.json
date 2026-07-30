@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": "evt_001",
+    "user_id": "u_4823",
+    "timestamp": "2026-07-27T15:45:00Z",
+    "ip_address": "85.214.10.20",
+    "user_agent": "Firefox 128 on Linux",
+    "country": "DE",
+    "city": "Berlin",
+    "latitude": 52.52,
+    "longitude": 13.405,
+    "timezone_offset_hours": 2,
+    "asn": "AS24940",
+    "auth_method": "password",
+    "success": true
+  },
+  {
+    "event_id": "evt_002",
+    "user_id": "u_9001",
+    "timestamp": "2026-07-29T14:30:00Z",
+    "ip_address": "198.51.100.25",
+    "user_agent": "Safari 18 on macOS",
+    "country": "US",
+    "city": "Austin",
+    "latitude": 30.2672,
+    "longitude": -97.7431,
+    "timezone_offset_hours": -5,
+    "asn": "AS7922",
+    "auth_method": "passkey",
+    "success": true
+  }
+]

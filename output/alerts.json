@@ -1,0 +1,49 @@
+[
+  {
+    "event_id": "evt_001",
+    "user_id": "u_4823",
+    "score": 1.0,
+    "verdict": "high_risk",
+    "rules_fired": [
+      "new_device_new_country",
+      "unusual_login_hour",
+      "unusual_auth_method",
+      "impossible_travel"
+    ],
+    "explanation_user": "We noticed a sign-in from Berlin, Germany at 5:45 PM local time. It came from a device we have not seen before. Your previous sign-in was from Boston, United States only 2.0 hours earlier, which is faster than normal travel would allow. The sign-in used a method you do not normally use. If this was not you, reset your password, sign out other sessions, and review your recent sign-ins immediately.",
+    "explanation_admin": "Score 1.00. Rules: new_device_new_country, unusual_login_hour, unusual_auth_method, impossible_travel. Impossible travel: Boston, US -> Berlin, DE in 2.00h, 6080.70km, implied speed 3040.35km/h. New device fingerprint: ce3edc3be753. New country: DE. Unusual local login hour: 17:00. New authentication method: password. Prior profile: 3 successful logins, countries=['US'], 1 known device(s), auth_methods=['password_mfa'].",
+    "evidence": {
+      "rules_fired": [
+        "new_device_new_country",
+        "unusual_login_hour",
+        "unusual_auth_method",
+        "impossible_travel"
+      ],
+      "new_device": true,
+      "new_country": true,
+      "unusual_hour": true,
+      "unusual_auth_method": true,
+      "failed_login_count_30m": 0,
+      "current_device_fingerprint": "ce3edc3be753",
+      "local_login_hour": 17,
+      "previous_event": {
+        "event_id": "evt_103",
+        "user_id": "u_4823",
+        "timestamp": "2026-07-27T13:45:00Z",
+        "ip_address": "34.201.10.12",
+        "user_agent": "Chrome 126 on Windows 11",
+        "country": "US",
+        "city": "Boston",
+        "latitude": 42.3601,
+        "longitude": -71.0589,
+        "timezone_offset_hours": -4.0,
+        "asn": "AS14618",
+        "auth_method": "password_mfa",
+        "success": true
+      },
+      "distance_km": 6080.7,
+      "hours_between": 2.0,
+      "implied_speed_kmh": 3040.35
+    }
+  }
+]
